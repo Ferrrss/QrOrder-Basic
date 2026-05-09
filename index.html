@@ -1,23 +1,13 @@
 <!doctype html>
-<html data-composition-id="root" data-width="1920" data-height="1080">
+<html lang="es">
   <head>
-    <meta charset="UTF-8">
-    <title>QrOrder System - Promo</title>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QrOrder System</title>
   </head>
   <body>
-    <div
-      id="promo"
-      data-composition-id="promo"
-      data-composition-src="promo-video/index.html"
-      data-width="1920"
-      data-height="1080"
-      data-start="0"
-      data-duration="10"
-      data-track-index="0"
-    ></div>
-    <script>
-      window.__timelines = window.__timelines || {};
-      window.__timelines["root"] = { duration: 10 };
-    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
